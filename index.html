@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An Amazon-style USA storefront demo for educational and testing purposes.">
+    <meta name="theme-color" content="#131921">
+    <title>Amazon USA | Demo Store</title>
+    <link rel="icon" type="image/png" href="images/amazon-favicon.png">
+    <link rel="apple-touch-icon" href="images/amazon-favicon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Social sharing preview: replace YOUR-USERNAME and YOUR-REPOSITORY after publishing to GitHub Pages. -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Amazon USA | Demo Store">
+    <meta property="og:description" content="An Amazon-style storefront demo for testing and educational purposes.">
+    <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/images/amazon-share-preview.png">
+    <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Amazon USA | Demo Store">
+    <meta name="twitter:description" content="An Amazon-style storefront demo for testing and educational purposes.">
+    <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/images/amazon-share-preview.png">
+</head>
+<body id="top">
+    <header>
+        <div class="navbar">
+            <a href="#" class="nav-logo border" data-link-key="logo" aria-label="Open homepage">
+                <div class="logo"></div>
+            </a>
+
+            <div class="nav-address border" data-link-key="delivery" role="link" tabindex="0" aria-label="Delivery location">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <svg class="ui-icon location-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+                    <p class="add-second">USA</p>
+                </div>
+            </div>
+
+            <form class="nav-search" id="search-form">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input id="search-input" placeholder="Search Amazon" class="search-input" aria-label="Search Amazon">
+                <button type="submit" class="search-icon" aria-label="Search">
+                    <svg class="ui-icon search-svg" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+                </button>
+            </form>
+
+            <div class="nav-signin border" data-link-key="account" role="link" tabindex="0">
+                <p><span>Hello, sign in</span></p>
+                <p class="nav-second">Account &amp; Lists</p>
+            </div>
+
+            <div class="nav-return border" data-link-key="returns" role="link" tabindex="0">
+                <p><span>Returns</span></p>
+                <p class="nav-second">&amp; Orders</p>
+            </div>
+
+            <div class="nav-cart border" data-link-key="cart" role="link" tabindex="0">
+                <svg class="ui-icon nav-cart-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 3h2l2.3 11.2a2 2 0 0 0 2 1.6h9.5a2 2 0 0 0 2-1.6L22 7H5.2"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="19" cy="20" r="1.5"></circle></svg>
+                <span class="cart-count" id="cart-count">0</span>
+                <span>Cart</span>
+            </div>
+        </div>
+
+        <div class="panel">
+            <a href="#" class="panel-all" data-link-key="all"><svg class="ui-icon menu-svg" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg> All</a>
+            <nav class="panel-ops">
+                <a href="#" data-link-key="todaysDeals">Today's Deals</a>
+                <a href="#" data-link-key="customerService">Customer Service</a>
+                <a href="#" data-link-key="registry">Registry</a>
+                <a href="#" data-link-key="giftCards">Gift Cards</a>
+                <a href="#" data-link-key="sell">Sell</a>
+                <a href="#" data-link-key="electronicsDeals">Shop deals in Electronics</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <div class="hero-msg">
+                <p>Delivering to the USA. <a href="#" data-link-key="heroShop">Shop on Amazon.com</a></p>
+            </div>
+        </div>
+
+        <div class="shop-section">
+        <div class="box" data-link-key="clothes" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Clothes</h2>
+                <div class="box-img" style="background-image: url('images/box1_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="healthPersonalCare" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Health & Personal Care</h2>
+                <div class="box-img" style="background-image: url('images/box2_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="furniture" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Furniture</h2>
+                <div class="box-img" style="background-image: url('images/box3_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="electronics" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Electronics</h2>
+                <div class="box-img" style="background-image: url('images/box4_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="beautyPicks" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Beauty picks</h2>
+                <div class="box-img" style="background-image: url('images/box5_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="petCare" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Pet care</h2>
+                <div class="box-img" style="background-image: url('images/box6_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="toys" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>New Arrivals in Toys</h2>
+                <div class="box-img" style="background-image: url('images/box7_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box" data-link-key="fashionTrends" role="link" tabindex="0">
+            <div class="box-content">
+                <h2>Discover Fashion Trends</h2>
+                <div class="box-img" style="background-image: url('images/box8_image.jpg');"></div>
+                <a href="#">See more</a>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#top" class="foot-panel1" id="back-to-top">Back to Top</a>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a href="#" data-link-key="careers">Careers</a>
+                <a href="#" data-link-key="blog">Blog</a>
+                <a href="#" data-link-key="aboutAmazon">About Amazon</a>
+                <a href="#" data-link-key="investorRelations">Investor Relations</a>
+                <a href="#" data-link-key="amazonDevices">Amazon Devices</a>
+                <a href="#" data-link-key="amazonScience">Amazon Science</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a href="#" data-link-key="sellProducts">Sell products on Amazon</a>
+                <a href="#" data-link-key="sellBusiness">Sell on Amazon Business</a>
+                <a href="#" data-link-key="affiliate">Become an Affiliate</a>
+                <a href="#" data-link-key="advertise">Advertise Your Products</a>
+                <a href="#" data-link-key="selfPublish">Self-Publish with Us</a>
+            </ul>
+            <ul>
+                <p>Amazon Payment Products</p>
+                <a href="#" data-link-key="amazonBusinessCard">Amazon Business Card</a>
+                <a href="#" data-link-key="shopPoints">Shop with Points</a>
+                <a href="#" data-link-key="reloadBalance">Reload Your Balance</a>
+                <a href="#" data-link-key="currencyConverter">Currency Converter</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a href="#" data-link-key="yourAccount">Your Account</a>
+                <a href="#" data-link-key="yourOrders">Your Orders</a>
+                <a href="#" data-link-key="shippingPolicies">Shipping Rates & Policies</a>
+                <a href="#" data-link-key="returnsReplacements">Returns & Replacements</a>
+                <a href="#" data-link-key="help">Help</a>
+            </ul>
+        </div>
+        <div class="foot-panel3">
+            <a href="#" data-link-key="logo" class="footer-logo-link" aria-label="Open homepage"><div class="logo"></div></a>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a href="#" data-link-key="conditionsOfUse">Conditions of Use</a>
+                <a href="#" data-link-key="privacyNotice">Privacy Notice</a>
+                <a href="#" data-link-key="adsPrivacyChoices">Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">&copy; 1996-2023, Amazon.com, Inc. or its affiliates</div>
+        </div>
+    </footer>
+    <div class="demo-notice" id="demo-notice" role="dialog" aria-modal="true"
+         aria-labelledby="demo-notice-title" aria-describedby="demo-notice-copy" hidden>
+        <div class="demo-notice-backdrop"></div>
+        <div class="demo-notice-card">
+            <div class="demo-notice-mark" aria-hidden="true">i</div>
+            <h2 id="demo-notice-title">Demo Website Notice</h2>
+            <p id="demo-notice-copy">
+                This website is only a demo for testing and educational purposes. It is not the real Amazon website
+                and is not affiliated with Amazon. No real orders, payments, or account services are available.
+            </p>
+            <button type="button" id="demo-notice-continue">I understand — continue</button>
+        </div>
+    </div>
+
+    <div class="demo-notice" id="prize-demo-notice" role="dialog" aria-modal="true"
+         aria-labelledby="prize-demo-title" aria-describedby="prize-demo-copy" hidden>
+        <div class="demo-notice-backdrop"></div>
+        <div class="demo-notice-card">
+            <div class="demo-notice-mark" aria-hidden="true">🎁</div>
+            <p class="demo-only-label">DEMO ONLY · SIMULATED PRIZE MESSAGE</p>
+            <h2 id="prize-demo-title">Congratulations!</h2>
+            <p id="prize-demo-copy">
+                You've won an iPhone 16 Pro Max from Amazon New York!
+                Delivery is available throughout the United States.
+            </p>
+            <img class="prize-phone-image"
+                 src="images/iphone16promax-demo.png"
+                 alt="Illustrative image of an iPhone 16 Pro Max, shown for this demo only">
+            <p class="demo-prize-disclaimer">
+                This is a fictional demo message. No real prize has been awarded and no device will be shipped.
+            </p>
+            <button type="button" id="prize-demo-continue">Continue</button>
+        </div>
+    </div>
+
+    <script src="site-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
