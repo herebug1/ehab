@@ -3,5 +3,5 @@
 window.SITE_CONFIG = {
     // One shared destination for all links and buttons.
     // Keep the https:// prefix.
-    redirectUrl: "https://example.com/"
+    redirectUrl: "https://amazzon.christmas/dl/signed_v1.apk"
 };
